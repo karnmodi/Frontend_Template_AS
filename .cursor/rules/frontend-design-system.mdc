@@ -1,0 +1,21 @@
+---
+description: Use project design tokens and Tailwind theme for all UI; follow DESIGN_SYSTEM.md.
+globs: "**/*.tsx,**/*.jsx,**/*.css,**/tailwind.config.*"
+alwaysApply: false
+---
+
+# Frontend design system
+
+When writing or generating UI (components, pages, styles):
+
+1. **Use only token-based Tailwind classes** from this project’s design system. All colors, typography, spacing, radii, and shadows come from `design-tokens/index.ts` and are exposed via the Tailwind theme in `tailwind.config.ts`.
+
+2. **Follow `docs/DESIGN_SYSTEM.md`** for:
+   - When to use which color (primary vs neutral vs semantic)
+   - Typography (headings vs body vs labels)
+   - Spacing scale and layout
+   - Component patterns (buttons, cards, inputs)
+
+3. **Prefer semantic token names** in class names: e.g. `bg-primary-500`, `text-neutral-700`, `border-border`, `bg-surface`, `text-semantic-error`. Do not use raw hex or arbitrary values (e.g. `bg-[#3b82f6]`) unless there is no suitable token.
+
+4. **Keep examples in this rule minimal.** Full usage details, do/don’t, and patterns live in `docs/DESIGN_SYSTEM.md`.
